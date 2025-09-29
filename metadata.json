@@ -1,0 +1,7 @@
+{
+  "name": "JSON Explorer",
+  "description": "A desktop-style application for viewing, comparing, and analyzing JSON data. Features include a tree view, syntax highlighting, side-by-side diffing, and multiple tabs.",
+  "requestFramePermissions": [
+    "clipboard-read"
+  ]
+}
